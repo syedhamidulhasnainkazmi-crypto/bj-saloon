@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>BJ Saloon – Beauty Salon Lahore | Pexels imagery</title>
+  <!-- meta pwa seo -->
+  <meta name="description" content="BJ Saloon – premium beauty salon in Lahore. Bridal makeup, haircut, facial, manicure, waxing, threading. Book via WhatsApp.">
+  <meta name="theme-color" content="#bf9f6f">
+  <!-- tailwind + fonts + FA -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+    h1, h2, h3, .serif-heading { font-family: 'Cormorant Garamond', serif; font-weight: 600; letter-spacing: 0.02em; }
+    .gold { color: #bf9f6f; }
+    .bg-gold { background-color: #bf9f6f; }
+    .bg-soft-pink { background-color: #fff7f5; }
+    .border-gold-light { border-color: #e3d2bf; }
+    .btn-gold { background-color: #bf9f6f; transition: 0.25s; color: white; }
+    .btn-gold:hover { background-color: #a7875a; }
+    .btn-outline-gold { border: 1.5px solid #bf9f6f; color: #bf9f6f; }
+    .btn-outline-gold:hover { background: #bf9f6f; color: white; }
+    .sticky-nav { position: sticky; top: 0; z-index: 40; backdrop-filter: blur(12px); background: rgba(255,255,255,0.9); }
+    .floating-btn { position: fixed; bottom: 24px; right: 24px; width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.15); z-index: 50; border: 2px solid white; }
+    .floating-call { right: 96px; background: #bf9f6f; }
+    .floating-wa { background: #25D366; }
+    .section-p { padding: 4rem 1rem; }
+    @media (min-width:768px) { .section-p { padding: 5rem 2rem; } }
+    /* HERO image from Pexels (beauty salon) */
+    .hero-pexels { background: linear-gradient(105deg, #f7e4dbcc, #fcefe8cc), url('https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1600'); background-size: cover; background-position: center 25%; }
+    /* gallery grid - all images from Pexels (no Unsplash) */
+    .gallery-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1rem; }
+    @media (min-width:640px) { .gallery-grid { grid-template-columns: repeat(4,1fr); } }
+    .gallery-img { height: 200px; background-size: cover; background-position: center; border-radius: 1.5rem; border: 2px solid white; box-shadow: 0 12px 22px -8px rgba(0,0,0,0.15); transition: 0.3s; }
+    .gallery-img:hover { transform: scale(1.02); }
+    .card-hover { transition: 0.25s; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 25px 30px -12px rgba(191,159,111,0.2); }
+    /* fallback bg soft */
+  </style>
+</head>
+<body class="bg-[#fdfaf7] text-gray-800 antialiased">
+
+<!-- sticky nav -->
+<nav class="sticky-nav border-b border-gold-light/30 py-3 px-4 md:px-8 flex justify-between items-center">
+  <a href="#" class="text-3xl serif-heading gold font-semibold">BJ Saloon</a>
+  <div class="flex gap-6 text-sm font-medium">
+    <a href="#services" class="hover:gold">Services</a>
+    <a href="#gallery" class="hover:gold">Gallery</a>
+    <a href="#booking" class="hover:gold">Book</a>
+    <a href="#contact" class="hover:gold">Contact</a>
+  </div>
+</nav>
+
+<!-- floating buttons -->
+<a href="tel:+923360093234" class="floating-btn floating-call"><i class="fas fa-phone-alt text-2xl"></i></a>
+<a href="https://wa.me/923360093234" target="_blank" class="floating-btn floating-wa"><i class="fab fa-whatsapp text-2xl"></i></a>
+
+<main>
+  <!-- 1. HERO section with intro image (Pexels: beauty treatment) -->
+  <section class="hero-pexels section-p flex items-center">
+    <div class="max-w-6xl mx-auto w-full px-4">
+      <div class="max-w-2xl bg-white/50 backdrop-blur-sm p-8 md:p-10 rounded-3xl shadow-2xl border border-white/60">
+        <span class="gold text-lg font-medium">📍 Lahore, Pakistan</span>
+        <h1 class="text-5xl md:text-7xl font-bold serif-heading leading-tight mt-2">BJ Saloon –<br>Your Beauty, Our Passion</h1>
+        <p class="text-xl text-gray-800 mt-4 max-w-lg">Professional beauty & grooming services in Lahore.</p>
+        <div class="flex flex-wrap gap-5 mt-8">
+          <a href="#booking" class="btn-gold px-8 py-3 rounded-full shadow-md text-lg"><i class="far fa-calendar-check mr-2"></i>Book Appointment</a>
+          <a href="tel:+923360093234" class="btn-outline-gold px-8 py-3 rounded-full border-2 text-lg"><i class="fas fa-phone-alt mr-2"></i>Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT US -->
+  <section class="section-p bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl md:text-5xl serif-heading gold mb-5">About BJ Saloon</h2>
+      <div class="w-20 h-0.5 bg-gold-soft mx-auto mb-8"></div>
+      <p class="text-lg text-gray-700 leading-relaxed">BJ Saloon blends modern techniques with a relaxing environment. Our certified professionals use premium products to ensure you leave radiant. From bridal makeup to skincare, we focus on your individual needs — because your satisfaction is our passion.</p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-5 mt-12">
+        <div><i class="fas fa-smile text-4xl gold"></i><p class="font-medium mt-2">Customer first</p></div>
+        <div><i class="fas fa-leaf text-4xl gold"></i><p class="font-medium mt-2">Natural products</p></div>
+        <div><i class="fas fa-spa text-4xl gold"></i><p class="font-medium mt-2">Relaxing vibe</p></div>
+        <div><i class="fas fa-award text-4xl gold"></i><p class="font-medium mt-2">Trained staff</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SERVICES cards (icons) -->
+  <section id="services" class="section-p bg-soft-pink">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl md:text-5xl serif-heading gold text-center mb-4">Signature Services</h2>
+      <p class="text-center text-gray-600 mb-12">Premium care, transparent pricing</p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        <div class="bg-white p-6 rounded-3xl shadow-md card-hover text-center"><i class="fas fa-cut fa-2x gold mb-3"></i><h3 class="font-semibold">Hair Cutting & Styling</h3><p class="gold mt-2">PKR 1,200+</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-md card-hover text-center"><i class="fas fa-rings-wedding fa-2x gold mb-3"></i><h3 class="font-semibold">Bridal Makeup</h3><p class="gold mt-2">PKR 8,500+</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-md card-hover text-center"><i class="fas fa-magic fa-2x gold mb-3"></i><h3 class="font-semibold">Party Makeup</h3><p class="gold mt-2">PKR 4,500+</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-md card-hover text-center"><i class="fas fa-spa fa-2x gold mb-3"></i><h3 class="font-semibold">Facial & Skin Care</h3><p class="gold mt-2">PKR 2,500+</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-md card-hover text-center"><i class="fas fa-paint-brush fa-2x gold mb-3"></i><h3 class="font-semibold">Hair Coloring</h3><p class="gold mt-2">PKR 3,000+</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-md card-hover text-center"><i class="fas fa-hand-middle-finger fa-2x gold mb-3"></i><h3 class="font-semibold">Manicure & Pedicure</h3><p class="gold mt-2">PKR 2,200+</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-md card-hover text-center"><i class="fas fa-cloud-sun fa-2x gold mb-3"></i><h3 class="font-semibold">Waxing</h3><p class="gold mt-2">PKR 1,000+</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-md card-hover text-center"><i class="fas fa-eye fa-2x gold mb-3"></i><h3 class="font-semibold">Threading</h3><p class="gold mt-2">PKR 250+</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALLERY – ALL images from Pexels (no missing services) -->
+  <section id="gallery" class="section-p bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl serif-heading gold text-center mb-2">Moments of Beauty</h2>
+      <p class="text-center text-gray-500 mb-8">Pexels gallery – every service shown</p>
+      <div class="gallery-grid">
+        <!-- 1 haircut / styling -->
+        <div class="gallery-img" style="background-image:url('https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600');"><span class="bg-white/80 px-3 py-1 rounded-full text-sm m-2">💇‍♀️ haircut</span></div>
+        <!-- 2 bridal makeup -->
+        <div class="gallery-img" style="background-image:url('https://images.pexels.com/photos/2884939/pexels-photo-2884939.jpeg?auto=compress&cs=tinysrgb&w=600');"><span class="bg-white/80 px-3 py-1 rounded-full text-sm m-2">👰 bridal</span></div>
+        <!-- 3 party makeup / makeup -->
+        <div class="gallery-img" style="background-image:url('https://images.pexels.com/photos/6332796/pexels-photo-6332796.jpeg?auto=compress&cs=tinysrgb&w=600');"><span class="bg-white/80 px-3 py-1 rounded-full text-sm m-2">💄 party</span></div>
+        <!-- 4 facial & skin care -->
+        <div class="gallery-img" style="background-image:url('https://images.pexels.com/photos/5069444/pexels-photo-5069444.jpeg?auto=compress&cs=tinysrgb&w=600');"><span class="bg-white/80 px-3 py-1 rounded-full text-sm m-2">💆 facial</span></div>
+        <!-- 5 hair coloring (color treatment) -->
+        <div class="gallery-img" style="background-image:url('https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600&h=750&fit=crop');"><span class="bg-white/80 px-3 py-1 rounded-full text-sm m-2">🎨 hair color</span></div>
+        <!-- 6 MANICURE explicit Pexels -->
+        <div class="gallery-img" style="background-image:url('https://images.pexels.com/photos/3997377/pexels-photo-3997377.jpeg?auto=compress&cs=tinysrgb&w=600');"><span class="bg-white/80 px-3 py-1 rounded-full text-sm m-2">💅 manicure</span></div>
+        <!-- 7 WAXING explicit Pexels -->
+        <div class="gallery-img" style="background-image:url('https://images.pexels.com/photos/6629888/pexels-photo-6629888.jpeg?auto=compress&cs=tinysrgb&w=600');"><span class="bg-white/80 px-3 py-1 rounded-full text-sm m-2">👑 waxing</span></div>
+        <!-- 8 THREADING explicit Pexels (eyebrow threading) -->
+        <div class="gallery-img" style="background-image:url('https://images.pexels.com/photos/6629785/pexels-photo-6629785.jpeg?auto=compress&cs=tinysrgb&w=600');"><span class="bg-white/80 px-3 py-1 rounded-full text-sm m-2">🌸 threading</span></div>
+      </div>
+      <p class="text-xs text-gray-400 text-center mt-4">* all images from Pexels (beauty salon collection)</p>
+    </div>
+  </section>
+
+  <!-- 5. BOOKING FORM with WhatsApp -->
+  <section id="booking" class="section-p bg-soft-pink">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-4xl md:text-5xl serif-heading gold text-center mb-3">Book Your Appointment</h2>
+      <p class="text-center text-gray-600 mb-8">We'll confirm via WhatsApp within minutes</p>
+      <div class="bg-white p-6 md:p-8 rounded-3xl shadow-xl border border-gold-light/30">
+        <form id="bookingForm" onsubmit="event.preventDefault(); window.open('https://wa.me/923360093234?text='+encodeURIComponent('Hello BJ Saloon! I want to book:%0AName: '+document.getElementById('name').value+'%0APhone: '+document.getElementById('phone').value+'%0AService: '+document.getElementById('service').value+'%0ADate: '+document.getElementById('date').value+'%0ATime: '+document.getElementById('time').value+'%0AMessage: '+document.getElementById('msg').value), '_blank'); alert('📲 Redirecting to WhatsApp...');">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input type="text" id="name" placeholder="Full name *" required class="p-3 border border-gold-light rounded-xl">
+            <input type="tel" id="phone" placeholder="Phone / WhatsApp *" required class="p-3 border border-gold-light rounded-xl">
+            <select id="service" class="p-3 border border-gold-light rounded-xl bg-white">
+              <option>Hair Cutting & Styling</option><option>Bridal Makeup</option><option>Party Makeup</option><option>Facial & Skin Care</option><option>Hair Coloring</option><option>Manicure & Pedicure</option><option>Waxing</option><option>Threading</option>
+            </select>
+            <input type="date" id="date" required class="p-3 border border-gold-light rounded-xl">
+            <input type="time" id="time" required class="p-3 border border-gold-light rounded-xl">
+            <textarea id="msg" placeholder="Message (optional)" rows="2" class="p-3 border border-gold-light rounded-xl md:col-span-2"></textarea>
+          </div>
+          <button type="submit" class="btn-gold w-full mt-6 py-3 rounded-full text-lg"><i class="fab fa-whatsapp mr-2"></i>Send via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TESTIMONIALS -->
+  <section class="section-p bg-white">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-4xl serif-heading gold text-center mb-2">Client Love</h2>
+      <p class="text-center text-gray-500 mb-10">Real feedback from our clients</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white p-6 rounded-3xl shadow-lg border"><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><p class="italic my-2">"Best salon experience in Lahore. Professional staff."</p><p class="font-semibold">— Ayesha Khan</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-lg border"><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><p class="italic my-2">"Haircut and facial were perfect. Highly recommended."</p><p class="font-semibold">— Sana Malik</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-lg border"><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><p class="italic my-2">"Clean salon, friendly staff. Bridal makeup was beautiful."</p><p class="font-semibold">— Hina Ali</p></div>
+        <div class="bg-white p-6 rounded-3xl shadow-lg border"><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><i class="fas fa-star gold"></i><p class="italic my-2">"Affordable prices & excellent quality."</p><p class="font-semibold">— Maria Ahmed</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. GOOGLE MAP -->
+  <section class="px-4 pb-12">
+    <div class="max-w-6xl mx-auto rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3398.142426598717!2d74.355678!3d31.582045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39191b7d1b7d1b7d%3A0x1b7d1b7d1b7d1b7d!2s10-P.S%2C%20Lareches%20Scheme%2C%20Shalimar%20Interchange%2C%20Shalimar%20Link%20Rd%2C%20Gunj%20Lahore%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1680000000000" width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- 8. CONTACT -->
+  <section id="contact" class="section-p bg-soft-pink">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl serif-heading gold mb-6">Get in Touch</h2>
+      <div class="bg-white p-8 md:p-10 rounded-3xl shadow-xl border">
+        <p class="text-xl flex justify-center gap-2"><i class="fas fa-map-marker-alt gold"></i> 10-P.S, Lareches Scheme, Shalimar Link Road, Gunj Lahore, 54840</p>
+        <p class="text-xl mt-4 flex justify-center gap-2"><i class="fas fa-phone-alt gold"></i> +92 336 0093234</p>
+        <div class="flex flex-wrap gap-4 justify-center mt-8">
+          <a href="tel:+923360093234" class="btn-gold px-7 py-3 rounded-full"><i class="fas fa-phone mr-2"></i>Call Now</a>
+          <a href="https://wa.me/923360093234" class="btn-gold px-7 py-3 rounded-full" style="background:#25D366"><i class="fab fa-whatsapp mr-2"></i>WhatsApp</a>
+          <a href="https://maps.app.goo.gl/W83ASudWocy7HAFFA" target="_blank" class="btn-outline-gold px-7 py-3 rounded-full border-2"><i class="fas fa-location-dot mr-2"></i>Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FOOTER -->
+  <footer class="bg-white border-t border-gold-light/30 py-10 px-4">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 text-sm">
+      <div><h3 class="serif-heading text-3xl gold mb-2">BJ Saloon</h3><p class="text-gray-500">Your beauty, our passion – Lahore's premium salon.</p></div>
+      <div><h4 class="font-semibold mb-3">Quick links</h4><ul class="space-y-2 text-gray-600"><li><a href="#services" class="hover:gold">Services</a></li><li><a href="#gallery" class="hover:gold">Gallery</a></li><li><a href="#booking" class="hover:gold">Booking</a></li><li><a href="#contact" class="hover:gold">Contact</a></li></ul></div>
+      <div><h4 class="font-semibold mb-3">Services</h4><ul class="space-y-1 text-gray-600"><li>Hair</li><li>Bridal</li><li>Facial</li><li>Manicure</li><li>Waxing & Threading</li></ul></div>
+      <div><h4 class="font-semibold mb-3">Connect</h4><div class="flex gap-4 text-2xl gold"><i class="fab fa-facebook"></i><i class="fab fa-instagram"></i><i class="fab fa-tiktok"></i></div><p class="mt-4 text-gray-500"><i class="fas fa-map-pin gold mr-1"></i> Lahore, Pakistan</p><a href="https://maps.app.goo.gl/W83ASudWocy7HAFFA" class="gold underline text-sm">Google Maps link</a></div>
+    </div>
+    <div class="text-center text-gray-400 text-xs mt-10 border-t pt-5">© 2025 BJ Saloon – Pexels imagery. All rights reserved.</div>
+  </footer>
+</main>
+
+<!-- PWA Service Worker + manifest (caching all images) -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      const swScript = `
+        const CACHE_NAME = 'bj-pexels-v1';
+        const urlsToCache = [
+          '/', 'https://cdn.tailwindcss.com', 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css',
+          // hero + all gallery pexels images (every single one)
+          'https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1600',
+          'https://images.pexels.com/photos/2884939/pexels-photo-2884939.jpeg?auto=compress&cs=tinysrgb&w=600',
+          'https://images.pexels.com/photos/6332796/pexels-photo-6332796.jpeg?auto=compress&cs=tinysrgb&w=600',
+          'https://images.pexels.com/photos/5069444/pexels-photo-5069444.jpeg?auto=compress&cs=tinysrgb&w=600',
+          'https://images.pexels.com/photos/3997377/pexels-photo-3997377.jpeg?auto=compress&cs=tinysrgb&w=600',
+          'https://images.pexels.com/photos/6629888/pexels-photo-6629888.jpeg?auto=compress&cs=tinysrgb&w=600',
+          'https://images.pexels.com/photos/6629785/pexels-photo-6629785.jpeg?auto=compress&cs=tinysrgb&w=600'
+        ];
+        self.addEventListener('install', e => e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(urlsToCache))));
+        self.addEventListener('fetch', e => e.respondWith(caches.match(e.request).then(r => r || fetch(e.request))));
+      `;
+      const blob = new Blob([swScript], { type: 'application/javascript' });
+      navigator.serviceWorker.register(URL.createObjectURL(blob)).catch(console.log);
+    });
+  }
+  // dynamic manifest
+  const manifest = { name: "BJ Saloon", short_name: "BJ", start_url: "/", display: "standalone", theme_color: "#bf9f6f", icons: [{ src: "https://via.placeholder.com/192x192/bf9f6f/ffffff?text=BJ", sizes: "192x192", type: "image/png" }] };
+  const link = document.createElement('link'); link.rel = 'manifest'; link.href = URL.createObjectURL(new Blob([JSON.stringify(manifest)]));
+  document.head.appendChild(link);
+</script>
+</body>
+</html>
